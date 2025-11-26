@@ -2,8 +2,10 @@ package javaPack;
 
 public class MainProgram {
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+	public static void main(String[] args) 
+	{
+		UseChar Char = new UseChar();
+	
 
 	}
 
